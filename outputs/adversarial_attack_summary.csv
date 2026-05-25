@@ -1,0 +1,3 @@
+model,original_class,original_confidence,adversarial_class,adversarial_confidence,target_class,final_target_probability
+ResNet-18,flamingo,0.9977787137031555,sax,0.9997803568840027,sax,0.9997803568840027
+Swin-S,flamingo,0.9194695949554443,sax,0.9988521337509155,sax,0.9988521337509155
